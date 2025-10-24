@@ -1,139 +1,201 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <!-- HTML head: charset, viewport, title, stylesheet link. Topics: semantic head tags, linking CSS. -->
+    <!-- 
+    ============================================
+    HEAD SECTION - Basic HTML Setup
+    ============================================
+    Topics: Meta tags, viewport, title, CSS linking
+    
+    TODO: Replace "Your Project Name" with your actual project name
+    TODO: Update the title to match your project
+    -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>AI Assistant Pro - Your Personal AI Companion</title>
+    <title>Your Project Name - Your Project Tagline</title>
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
-    <!-- Navigation: semantic <nav>, brand, inline links. Topics: Flex layout, accessible anchors. -->
+    <!-- 
+    ============================================
+    NAVIGATION SECTION
+    ============================================
+    Topics: Semantic HTML, Flexbox layout, accessibility
+    
+    TODO: Replace "Your Brand Name" with your actual brand/company name
+    TODO: Update navigation links to match your sections
+    TODO: Change href="#features" to your actual section IDs
+    -->
     <nav>
       <div class="container">
         <div class="nav-content">
-          <div class="logo">AI Assistant Pro</div>
+          <div class="logo">Your Brand Name</div>
           <div class="nav-links">
             <a href="#features">Features</a>
             <a href="#pricing">Pricing</a>
-            <a href="#start">Get Started</a>
+            <a href="#contact">Contact</a>
           </div>
         </div>
       </div>
     </nav>
 
-    <!-- Hero: h1 with highlight, supporting copy, primary/secondary CTAs, hero image. Topics: headings, buttons, responsive layout. -->
+    <!-- 
+    ============================================
+    HERO SECTION - Main Landing Area
+    ============================================
+    Topics: Headings hierarchy, call-to-action buttons, responsive layout
+    
+    TODO: Replace all placeholder text with your actual content
+    TODO: Update the main headline to describe your product/service
+    TODO: Change the description paragraph to explain what you offer
+    TODO: Update button text to match your actions
+    TODO: Replace "your-image.jpg" with your actual hero image
+    -->
     <section class="hero">
       <div class="container">
         <div class="hero-content">
           <div class="hero-text">
             <h1>
-              Your Personal <span class="highlight">AI Assistant</span> is Here
-              <span class="animated-robot">🤖</span>
+              Your Main <span class="highlight">Headline</span> Goes Here
+              <!-- Optional: Add an emoji or icon next to your title -->
+              <span class="animated-icon">🚀</span>
             </h1>
             <p>
-              Experience the future of productivity with an AI companion that understands you, 
-              helps you work smarter, and makes your life easier every single day.
+              Write a compelling description of your product or service here. 
+              Explain what makes you special and why people should choose you. 
+              Keep it simple and easy to understand.
             </p>
             <div class="hero-buttons">
-              <button class="btn-primary">Start Free Trial</button>
-              <button class="btn-secondary">Watch Demo</button>
+              <button class="btn-primary">Get Started</button>
+              <button class="btn-secondary">Learn More</button>
             </div>
           </div>
           <div class="hero-image">
-            <img src="assets/images/ai-hero.jpg" alt="AI Assistant Technology" />
+            <img src="assets/images/your-hero-image.jpg" alt="Description of your image" />
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Stats: 4 items (number + label) in a responsive grid. Topics: CSS Grid, typography scale. -->
+    <!-- 
+    ============================================
+    STATS SECTION - Key Numbers/Metrics
+    ============================================
+    Topics: CSS Grid, typography scale, visual hierarchy
+    
+    TODO: Replace these numbers with your actual statistics
+    TODO: Update the labels to match what you're measuring
+    TODO: Add or remove stat items as needed (keep it to 4 for best layout)
+    -->
     <section class="stats">
       <div class="container">
         <div class="stats-grid">
           <div class="stat-item">
-            <div class="stat-number">2M+</div>
-            <div class="stat-label">Happy Users</div>
+            <div class="stat-number">1000+</div>
+            <div class="stat-label">Happy Customers</div>
           </div>
           <div class="stat-item">
-            <div class="stat-number">99.9%</div>
-            <div class="stat-label">Uptime</div>
+            <div class="stat-number">99%</div>
+            <div class="stat-label">Satisfaction Rate</div>
           </div>
           <div class="stat-item">
             <div class="stat-number">24/7</div>
-            <div class="stat-label">Always Available</div>
+            <div class="stat-label">Support Available</div>
           </div>
           <div class="stat-item">
             <div class="stat-number">50+</div>
-            <div class="stat-label">Languages</div>
+            <div class="stat-label">Countries Served</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Features: section header + 6 feature cards (icon, h3, p). Topics: grid layout, hover states, spacing. -->
+    <!-- 
+    ============================================
+    FEATURES SECTION - What You Offer
+    ============================================
+    Topics: Grid layout, hover effects, card design
+    
+    TODO: Replace "Why Choose Us" with your section title
+    TODO: Update the main heading to describe your benefits
+    TODO: Replace all feature cards with your actual features
+    TODO: Choose appropriate emojis/icons for each feature
+    TODO: Write clear, simple descriptions for each feature
+    -->
     <section class="features" id="features">
       <div class="container">
         <div class="section-header">
-          <div class="section-tag">Why Choose AI Assistant Pro</div>
+          <div class="section-tag">Why Choose Us</div>
           <h2 class="section-title">
             Everything You Need to <span class="highlight">Succeed</span>
           </h2>
         </div>
         <div class="features-grid">
           <div class="feature-card">
-            <div class="feature-icon">🧠</div>
-            <h3>Smart & Intuitive</h3>
+            <div class="feature-icon">⭐</div>
+            <h3>Feature One</h3>
             <p>
-              Advanced AI that learns your preferences and adapts to your unique 
-              working style for personalized assistance.
+              Explain your first main feature here. Keep it simple and focus on 
+              the benefit to your customer. What problem does this solve?
             </p>
           </div>
           <div class="feature-card">
             <div class="feature-icon">⚡</div>
-            <h3>Lightning Fast</h3>
+            <h3>Feature Two</h3>
             <p>
-              Get instant responses and complete tasks in seconds, not minutes. 
-              Boost your productivity by 10x.
+              Describe your second feature. Make it easy to understand. 
+              How does this help your customers achieve their goals?
             </p>
           </div>
           <div class="feature-card">
             <div class="feature-icon">🔒</div>
-            <h3>Privacy First</h3>
+            <h3>Feature Three</h3>
             <p>
-              Your data is encrypted and secure. We never share your information 
-              with third parties.
+              Write about your third feature here. Focus on what makes 
+              you different from your competitors. What's your advantage?
             </p>
           </div>
           <div class="feature-card">
             <div class="feature-icon">🌍</div>
-            <h3>Multilingual</h3>
+            <h3>Feature Four</h3>
             <p>
-              Communicate in over 50 languages with perfect understanding 
-              and natural responses.
+              Explain your fourth feature. Keep the language simple and 
+              direct. What value do you provide to your customers?
             </p>
           </div>
           <div class="feature-card">
             <div class="feature-icon">📱</div>
-            <h3>Cross-Platform</h3>
+            <h3>Feature Five</h3>
             <p>
-              Access your AI assistant anywhere - desktop, mobile, tablet, 
-              or smart devices.
+              Describe your fifth feature. Make sure it's relevant to your 
+              target audience. How does this improve their experience?
             </p>
           </div>
           <div class="feature-card">
             <div class="feature-icon">🎯</div>
-            <h3>Task Master</h3>
+            <h3>Feature Six</h3>
             <p>
-              From scheduling meetings to writing emails, your AI handles 
-              everything so you can focus on what matters.
+              Write about your final feature. End with your strongest 
+              benefit or most unique selling point. Why choose you?
             </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Pricing: two cards, one featured; list with custom bullets; CTA buttons. Topics: grid, lists with ::before, button styles. -->
+    <!-- 
+    ============================================
+    PRICING SECTION - Your Plans/Packages
+    ============================================
+    Topics: Grid layout, lists with custom bullets, button styling
+    
+    TODO: Replace "Pricing" with your section title
+    TODO: Update plan names to match your offerings
+    TODO: Change prices to your actual pricing
+    TODO: Replace feature lists with your actual features
+    TODO: Update button text to match your actions
+    TODO: Choose which plan should be "featured" (most popular)
+    -->
     <section class="pricing" id="pricing">
       <div class="container">
         <div class="section-header">
@@ -144,87 +206,107 @@
         </div>
         <div class="pricing-cards">
           <div class="pricing-card">
-            <div class="pricing-name">Free</div>
-            <div class="pricing-price">$0</div>
-            <div class="pricing-period">Forever free</div>
+            <div class="pricing-name">Basic Plan</div>
+            <div class="pricing-price">$29</div>
+            <div class="pricing-period">Per month</div>
             <ul class="pricing-features">
-              <li>Basic AI assistance</li>
-              <li>10 requests per day</li>
+              <li>Basic features included</li>
               <li>Email support</li>
-              <li>Mobile app access</li>
-              <li>Basic task automation</li>
-              <li>Community forum</li>
+              <li>Standard templates</li>
+              <li>Basic analytics</li>
+              <li>Community access</li>
+              <li>Mobile app</li>
             </ul>
-            <button class="pricing-button">Get Started Free</button>
+            <button class="pricing-button">Get Started</button>
           </div>
           <div class="pricing-card featured">
             <div class="pricing-badge">Most Popular</div>
-            <div class="pricing-name">Pro</div>
-            <div class="pricing-price">$19</div>
+            <div class="pricing-name">Pro Plan</div>
+            <div class="pricing-price">$59</div>
             <div class="pricing-period">Per month</div>
             <ul class="pricing-features">
-              <li>Everything in Free</li>
-              <li>Unlimited requests</li>
+              <li>Everything in Basic</li>
               <li>Priority support</li>
-              <li>Advanced AI features</li>
+              <li>Advanced features</li>
               <li>Custom integrations</li>
+              <li>Advanced analytics</li>
               <li>API access</li>
             </ul>
-            <button class="pricing-button">Start Pro Trial</button>
+            <button class="pricing-button">Start Free Trial</button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- CTA: centered copy and primary button. Topics: spacing, contrast, clear CTA. -->
-    <section class="cta" id="start">
+    <!-- 
+    ============================================
+    CALL-TO-ACTION SECTION - Final Push
+    ============================================
+    Topics: Centered layout, contrast, clear messaging
+    
+    TODO: Replace the headline with your final call-to-action
+    TODO: Update the description to encourage action
+    TODO: Change button text to match your desired action
+    TODO: Update the ID to match your navigation link
+    -->
+    <section class="cta" id="contact">
       <div class="container">
         <div class="cta-content">
-          <h2>Ready to Transform Your Productivity?</h2>
+          <h2>Ready to Get Started?</h2>
           <p>
-            Join millions of users who have revolutionized their daily workflow 
-            with AI Assistant Pro. Your smarter future starts today.
+            Join thousands of satisfied customers who have already made the switch. 
+            Your success story starts today with our simple, effective solution.
           </p>
-          <button class="btn-white">Start Free Trial</button>
+          <button class="btn-white">Contact Us Now</button>
         </div>
       </div>
     </section>
 
-    <!-- Footer: 4 columns + bottom note. Topics: CSS Grid columns, link styles, dark theme. -->
+    <!-- 
+    ============================================
+    FOOTER SECTION - Site Information
+    ============================================
+    Topics: CSS Grid columns, link styling, dark theme
+    
+    TODO: Replace "Your Company Name" with your actual company name
+    TODO: Update the company description
+    TODO: Replace footer links with your actual pages
+    TODO: Update copyright year and company name
+    -->
     <footer>
       <div class="container">
         <div class="footer-content">
           <div class="footer-brand">
-            <h3>AI Assistant Pro</h3>
+            <h3>Your Company Name</h3>
             <p>
-              Empowering individuals and businesses with intelligent AI assistance 
-              that adapts to your needs and accelerates your success.
+              A brief description of your company and what you do. 
+              Keep it simple and focus on your main value proposition.
             </p>
           </div>
           <div class="footer-links">
             <h4>Product</h4>
-            <a href="#">Features</a>
-            <a href="#">Pricing</a>
-            <a href="#">API</a>
-            <a href="#">Integrations</a>
+            <a href="#features">Features</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#">Documentation</a>
+            <a href="#">Support</a>
           </div>
           <div class="footer-links">
             <h4>Company</h4>
             <a href="#">About Us</a>
             <a href="#">Careers</a>
-            <a href="#">Press</a>
+            <a href="#">Blog</a>
             <a href="#">Contact</a>
           </div>
           <div class="footer-links">
-            <h4>Support</h4>
-            <a href="#">Help Center</a>
-            <a href="#">Community</a>
-            <a href="#">Terms</a>
-            <a href="#">Privacy</a>
+            <h4>Legal</h4>
+            <a href="#">Terms of Service</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Cookie Policy</a>
+            <a href="#">GDPR</a>
           </div>
         </div>
         <div class="footer-bottom">
-          <p>&copy; 2025 AI Assistant Pro. All rights reserved.</p>
+          <p>&copy; 2025 Your Company Name. All rights reserved.</p>
         </div>
       </div>
     </footer>

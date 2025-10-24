@@ -1,5 +1,19 @@
-/* CSS reset, base typography, container. Topics: box-sizing, font stack, spacing. */
-/* Reset and Basic Styles */
+/* 
+============================================
+CSS TEMPLATE - Complete Website Styling
+============================================
+This template includes all the styling you need for a modern, responsive website.
+Each section is clearly marked with comments explaining what it does.
+
+Topics covered: CSS Reset, Flexbox, Grid, Responsive Design, Animations, Typography
+*/
+
+/* 
+============================================
+CSS RESET - Clean Starting Point
+============================================
+Topics: Box-sizing, margin/padding reset, smooth scrolling
+*/
 * {
   margin: 0;
   padding: 0;
@@ -11,29 +25,38 @@ html {
 }
 
 body {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
-    Ubuntu, Cantarell, sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.6;
   color: #1a202c;
-  overflow-x: hidden;
+  background: #ffffff;
 }
 
+/* 
+============================================
+CONTAINER - Consistent Max Width
+============================================
+Topics: Max-width, centering, responsive padding
+*/
 .container {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 24px;
 }
 
-/* Nav: sticky bar, flex layout, gradient brand text, link hovers. Topics: position:sticky, backdrop-filter, flex. */
-/* Navigation */
+/* 
+============================================
+NAVIGATION - Sticky Header
+============================================
+Topics: Position sticky, backdrop-filter, flexbox layout
+*/
 nav {
-  padding: 24px 0;
   position: sticky;
   top: 0;
-  width: 100%;
   background: rgba(255, 255, 255, 0.95);
   backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
   z-index: 100;
-  border-bottom: 1px solid rgba(100, 21, 255, 0.1);
+  padding: 24px 0;
 }
 
 .nav-content {
@@ -45,7 +68,8 @@ nav {
 .logo {
   font-size: 28px;
   font-weight: 900;
-  background: linear-gradient(135deg, #6415ff 0%, #a855f7 100%);
+  /* TODO: Change these colors to match your brand */
+  background: linear-gradient(135deg, #2563eb 0%, #f59e0b 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -54,129 +78,122 @@ nav {
 .nav-links {
   display: flex;
   gap: 32px;
-  align-items: center;
 }
 
 .nav-links a {
   text-decoration: none;
-  color: #4a5568;
   font-weight: 600;
   transition: color 0.3s ease;
+  /* TODO: Change this color to match your brand */
+  color: #4a5568;
 }
 
 .nav-links a:hover {
-  color: #6415ff;
+  /* TODO: Change this color to match your brand */
+  color: #2563eb;
 }
 
-/* Buttons: variants (primary/secondary/white). Topics: component classes, transitions, accessibility. */
-/* Button Styles */
+/* 
+============================================
+BUTTONS - Reusable Button Styles
+============================================
+Topics: Component classes, transitions, hover effects
+*/
 .btn-primary, .btn-secondary, .btn-white {
-  padding: 12px 28px;
-  border-radius: 50px;
-  font-weight: 700;
+  padding: 16px 32px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 16px;
   cursor: pointer;
   transition: all 0.3s ease;
   text-decoration: none;
   display: inline-block;
-  border: none;
+  text-align: center;
 }
 
 .btn-primary {
-  background: #6415ff;
+  /* TODO: Change these colors to match your brand */
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
   color: white;
+  box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
 }
 
 .btn-primary:hover {
-  background: #5011cc;
+  background: linear-gradient(135deg, #1d4ed8 0%, #1e40af 100%);
   transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(37, 99, 235, 0.4);
 }
 
 .btn-secondary {
   background: transparent;
-  color: #6415ff;
-  border: 2px solid #6415ff;
+  /* TODO: Change this color to match your brand */
+  color: #2563eb;
+  border: 2px solid #2563eb;
 }
 
 .btn-secondary:hover {
-  background: #6415ff;
+  background: #2563eb;
   color: white;
+  box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
 }
 
 .btn-white {
   background: white;
-  color: #6415ff;
+  /* TODO: Change this color to match your brand */
+  color: #2563eb;
   font-size: 18px;
   padding: 16px 40px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
 }
 
 .btn-white:hover {
-  background: #f0f0f0;
+  background: #f8fafc;
   transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
 }
 
-/* Hero: split layout, highlighted text, image card. Topics: flex, typography scale, gradients. */
-/* Hero Section */
+/* 
+============================================
+HERO SECTION - Main Landing Area
+============================================
+Topics: Flexbox layout, viewport units, background gradients
+*/
 .hero {
   min-height: calc(100vh - 48px);
   display: flex;
   align-items: center;
   padding-top: 0;
   padding-bottom: 0;
+  /* TODO: Change this background to match your brand */
   background: linear-gradient(135deg, #f8f9ff 0%, #fff 100%);
   position: relative;
 }
 
-/* Animated Robot Emoji */
-.animated-robot {
-  display: inline-block;
-  font-size: 48px;
-  animation: robotFloat 3s ease-in-out infinite;
-  margin-left: 15px;
-  opacity: 0.8;
-  vertical-align: middle;
-}
-
-@keyframes robotFloat {
-  0%, 100% {
-    transform: translateY(0px) rotate(0deg);
-  }
-  50% {
-    transform: translateY(-15px) rotate(5deg);
-  }
-}
-
 .hero-content {
   display: flex;
-  gap: 60px;
   justify-content: space-between;
   align-items: center;
+  position: relative;
+  z-index: 1;
 }
 
 .hero-text {
   flex: 1;
+  max-width: 600px;
 }
 
 .hero-text h1 {
-  font-size: 56px;
+  font-size: 64px;
   font-weight: 900;
+  line-height: 1.1;
   margin-bottom: 24px;
   color: #1a202c;
 }
 
-.hero-image {
-  width: 50%;
-  max-width: 500px;
-}
-
-.hero-image img {
-  width: 100%;
-  height: auto;
-  border-radius: 20px;
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
-}
-
 .hero-text .highlight {
-  background: linear-gradient(135deg, #6415ff 0%, #a855f7 100%);
+  /* TODO: Change this gradient to match your brand */
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -192,25 +209,76 @@ nav {
 .hero-buttons {
   display: flex;
   gap: 16px;
+  flex-wrap: wrap;
 }
 
-/* Stats: 4-column grid of metrics. Topics: Grid, hover transform, contrast. */
-/* Stats Section */
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Animated Icon (Optional) */
+.animated-icon {
+  display: inline-block;
+  font-size: 48px;
+  animation: iconFloat 3s ease-in-out infinite;
+  margin-left: 15px;
+  opacity: 0.8;
+  vertical-align: middle;
+}
+
+@keyframes iconFloat {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-15px) rotate(5deg);
+  }
+}
+
+/* 
+============================================
+STATS SECTION - Key Metrics
+============================================
+Topics: CSS Grid, background gradients, text shadows
+*/
 .stats {
-  background: #6415ff;
+  /* TODO: Change this background to match your brand */
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
   padding: 80px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.stats::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="white" opacity="0.1"/><circle cx="75" cy="75" r="1" fill="white" opacity="0.1"/><circle cx="50" cy="10" r="0.5" fill="white" opacity="0.1"/><circle cx="10" cy="60" r="0.5" fill="white" opacity="0.1"/><circle cx="90" cy="40" r="0.5" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+  opacity: 0.3;
 }
 
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 40px;
-}
-
-.stat-item {
   text-align: center;
   color: white;
   transition: transform 0.3s ease;
+  position: relative;
+  z-index: 1;
 }
 
 .stat-item:hover {
@@ -221,18 +289,24 @@ nav {
   font-size: 48px;
   font-weight: 900;
   margin-bottom: 8px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
 }
 
 .stat-label {
   font-size: 16px;
+  font-weight: 600;
   opacity: 0.9;
 }
 
-/* Features: 3-column card grid with icon, h3, p. Topics: grid, hover lift, spacing. */
-/* Features Section */
+/* 
+============================================
+FEATURES SECTION - What You Offer
+============================================
+Topics: CSS Grid, card design, hover effects
+*/
 .features {
   padding: 120px 0;
-  background: white;
+  background: #ffffff;
 }
 
 .section-header {
@@ -241,11 +315,12 @@ nav {
 }
 
 .section-tag {
-  color: #6415ff;
+  /* TODO: Change this color to match your brand */
+  color: #2563eb;
   font-weight: 700;
   font-size: 14px;
-  letter-spacing: 2px;
   text-transform: uppercase;
+  letter-spacing: 1px;
   margin-bottom: 16px;
 }
 
@@ -253,6 +328,7 @@ nav {
   font-size: 48px;
   font-weight: 900;
   color: #1a202c;
+  margin-bottom: 24px;
 }
 
 .features-grid {
@@ -264,25 +340,42 @@ nav {
 .feature-card {
   text-align: center;
   padding: 40px 24px;
-  border-radius: 16px;
-  background: #f8f9ff;
-  transition: transform 0.3s ease, background 0.3s ease;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #f8fafc 0%, #f1f5f9 100%);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(37, 99, 235, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.feature-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  /* TODO: Change this gradient to match your brand */
+  background: linear-gradient(90deg, #2563eb 0%, #f59e0b 100%);
 }
 
 .feature-card:hover {
-  transform: translateY(-10px) scale(1.05);
-  background: #f0f2ff;
+  transform: translateY(-10px) scale(1.02);
+  background: linear-gradient(145deg, #f0f9ff 0%, #e0f2fe 100%);
+  box-shadow: 0 20px 40px rgba(37, 99, 235, 0.15);
+  border-color: rgba(37, 99, 235, 0.2);
 }
 
 .feature-icon {
-  font-size: 32px;
+  font-size: 48px;
   margin-bottom: 24px;
 }
 
 .feature-card h3 {
   font-size: 24px;
-  margin-bottom: 12px;
+  font-weight: 700;
   color: #1a202c;
+  margin-bottom: 16px;
 }
 
 .feature-card p {
@@ -290,68 +383,77 @@ nav {
   line-height: 1.6;
 }
 
-/* Pricing: 2-card grid, featured style, list bullets. Topics: grid, ::before, button states. */
-/* Pricing Section */
+/* 
+============================================
+PRICING SECTION - Plans and Packages
+============================================
+Topics: Grid layout, featured cards, custom list bullets
+*/
 .pricing {
   padding: 120px 0;
-  background: linear-gradient(135deg, #f8f9ff 0%, #fff 100%);
+  background: #f8f9ff;
 }
 
 .pricing-cards {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 40px;
-  margin-top: 60px;
+  max-width: 800px;
+  margin: 0 auto;
 }
 
 .pricing-card {
   background: white;
-  padding: 48px;
   border-radius: 20px;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  padding: 40px;
+  text-align: center;
+  position: relative;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
 }
 
 .pricing-card:hover {
   transform: translateY(-10px);
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
 }
 
 .pricing-card.featured {
-  background: #6415ff;
+  /* TODO: Change this background to match your brand */
+  background: linear-gradient(145deg, #2563eb 0%, #1d4ed8 100%);
   color: white;
-}
-
-.pricing-card.featured:hover {
-  transform: translateY(-10px) scale(1.05);
+  transform: scale(1.05);
+  box-shadow: 0 25px 50px rgba(37, 99, 235, 0.3);
 }
 
 .pricing-badge {
-  background: #fbbf24;
-  color: #1a202c;
+  /* TODO: Change this background to match your brand */
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  color: white;
   padding: 6px 16px;
   border-radius: 20px;
   font-size: 12px;
   font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
   margin-bottom: 16px;
   display: inline-block;
+  box-shadow: 0 4px 15px rgba(245, 158, 11, 0.3);
 }
 
 .pricing-name {
-  font-size: 28px;
-  font-weight: 900;
+  font-size: 24px;
+  font-weight: 700;
   margin-bottom: 16px;
 }
 
 .pricing-price {
-  font-size: 56px;
+  font-size: 48px;
   font-weight: 900;
   margin-bottom: 8px;
 }
 
 .pricing-period {
-  font-size: 16px;
-  opacity: 0.7;
+  color: #4a5568;
   margin-bottom: 32px;
 }
 
@@ -361,83 +463,137 @@ nav {
 }
 
 .pricing-features li {
-  padding: 12px 0;
-  display: flex;
-  align-items: center;
-  gap: 12px;
+  padding: 8px 0;
+  position: relative;
+  padding-left: 32px;
 }
 
 .pricing-features li::before {
-  content: "✓";
+  content: '✓';
+  position: absolute;
+  left: 0;
+  top: 8px;
   width: 24px;
   height: 24px;
-  background: rgba(100, 21, 255, 0.2);
+  background: rgba(37, 99, 235, 0.2);
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-weight: bold;
-  flex-shrink: 0;
+  font-size: 12px;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.pricing-card.featured .pricing-features li::before {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
 }
 
 .pricing-button {
   width: 100%;
   padding: 16px;
-  border-radius: 50px;
   border: none;
-  font-weight: 700;
+  border-radius: 12px;
+  font-weight: 600;
   font-size: 16px;
   cursor: pointer;
-  transition: background 0.3s ease;
-  background: #6415ff;
+  transition: all 0.3s ease;
+  /* TODO: Change this background to match your brand */
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
   color: white;
+  box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
 }
 
 .pricing-button:hover {
-  background: #5011cc;
+  background: linear-gradient(135deg, #1d4ed8 0%, #1e40af 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(37, 99, 235, 0.4);
 }
 
 .pricing-card.featured .pricing-button {
   background: white;
-  color: #6415ff;
+  color: #2563eb;
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.3);
 }
 
 .pricing-card.featured .pricing-button:hover {
-  background: #f0f0f0;
+  background: #f8fafc;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(255, 255, 255, 0.4);
 }
 
-.pricing-card.featured .pricing-features li::before {
-  background: rgba(255, 255, 255, 0.3);
-}
-
-/* CTA: centered copy + button. Topics: contrast, spacing, clear CTA. */
-/* CTA Section */
+/* 
+============================================
+CTA SECTION - Call to Action
+============================================
+Topics: Centered layout, background images, text shadows
+*/
 .cta {
   padding: 120px 0;
-  background: linear-gradient(135deg, #6415ff 0%, #a855f7 100%);
   text-align: center;
   color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+/* TODO: Replace this background image with your own */
+.cta-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url('assets/images/cta-background.jpg');
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+}
+
+.cta-background::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  /* TODO: Change this overlay color to match your brand */
+  background: rgba(37, 99, 235, 0.7);
+  z-index: 1;
+}
+
+.cta-content {
+  position: relative;
+  z-index: 2;
 }
 
 .cta h2 {
   font-size: 48px;
   font-weight: 900;
   margin-bottom: 24px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
 }
 
 .cta p {
-  font-size: 20px;
-  opacity: 0.9;
-  max-width: 600px;
-  margin: 0 auto 40px;
+  font-size: 24px;
+  margin-bottom: 16px;
+  /* TODO: Change this gradient to match your brand */
+  background: linear-gradient(135deg, #2563eb 0%, #f59e0b 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
-/* Footer: 4-column grid, link list, dark theme. Topics: grid columns, hover color. */
-/* Footer */
+/* 
+============================================
+FOOTER SECTION - Site Information
+============================================
+Topics: CSS Grid columns, dark theme, link styling
+*/
 footer {
   background: #1a202c;
   color: white;
-  padding: 60px 0;
+  padding: 80px 0 40px;
 }
 
 .footer-content {
@@ -447,16 +603,12 @@ footer {
   margin-bottom: 40px;
 }
 
-.footer-brand {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
 .footer-brand h3 {
   font-size: 24px;
+  font-weight: 900;
   margin-bottom: 16px;
-  background: linear-gradient(135deg, #6415ff 0%, #a855f7 100%);
+  /* TODO: Change this gradient to match your brand */
+  background: linear-gradient(135deg, #2563eb 0%, #f59e0b 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -469,20 +621,21 @@ footer {
 
 .footer-links h4 {
   font-size: 18px;
-  margin-bottom: 20px;
-  color: #cbd5e0;
+  font-weight: 700;
+  margin-bottom: 16px;
 }
 
 .footer-links a {
   display: block;
   color: #a0aec0;
   text-decoration: none;
-  margin-bottom: 12px;
-  transition: color 0.3s ease, transform 0.3s ease;
+  margin-bottom: 8px;
+  transition: all 0.3s ease;
 }
 
 .footer-links a:hover {
-  color: #6415ff;
+  /* TODO: Change this color to match your brand */
+  color: #2563eb;
   transform: translateX(5px);
 }
 
@@ -493,8 +646,14 @@ footer {
   color: #a0aec0;
 }
 
-/* Responsive: grid changes, stack hero, scale type. Topics: media queries, mobile-first tweaks. */
-/* Responsive */
+/* 
+============================================
+RESPONSIVE DESIGN - Mobile First
+============================================
+Topics: Media queries, mobile-first approach, flexible layouts
+*/
+
+/* Tablet Styles */
 @media (max-width: 968px) {
   .nav-links {
     display: none;
@@ -502,6 +661,29 @@ footer {
 
   .hero {
     padding-top: 20px;
+  }
+
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text h1 {
+    font-size: 48px;
+  }
+
+  .hero-image {
+    width: 80%;
+    max-width: 300px;
+    margin-top: 40px;
+  }
+
+  .hero-image img {
+    border-radius: 15px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
   }
 
   .stats-grid {
@@ -512,14 +694,6 @@ footer {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .curriculum-content {
-    grid-template-columns: 1fr;
-  }
-
-  .testimonials-grid {
-    grid-template-columns: 1fr;
-  }
-
   .pricing-cards {
     grid-template-columns: 1fr;
   }
@@ -528,21 +702,7 @@ footer {
     grid-template-columns: 1fr 1fr;
   }
 
-  .hero-content {
-    flex-direction: column;
-    text-align: center;
-  }
-
-  .hero-image {
-    width: 80%;
-    max-width: 300px;
-  }
-
-  .hero-image img {
-    border-radius: 15px;
-  }
-
-  .animated-robot {
+  .animated-icon {
     font-size: 36px;
     position: absolute;
     top: 20px;
@@ -550,12 +710,9 @@ footer {
     margin-left: 0;
     z-index: 10;
   }
-
-  .hero-buttons {
-    justify-content: center;
-  }
 }
 
+/* Mobile Styles */
 @media (max-width: 640px) {
   .hero {
     padding-top: 30px;
@@ -566,10 +723,6 @@ footer {
   }
 
   .section-title {
-    font-size: 32px;
-  }
-
-  .curriculum-text h2 {
     font-size: 32px;
   }
 
@@ -603,3 +756,40 @@ footer {
     font-size: 40px;
   }
 }
+
+/* 
+============================================
+CUSTOMIZATION NOTES
+============================================
+
+To customize this template for your brand:
+
+1. COLORS: Search for "TODO: Change this color" and update:
+   - Primary brand color (currently #2563eb - blue)
+   - Secondary brand color (currently #f59e0b - orange)
+   - Text colors and backgrounds
+
+2. FONTS: Update the font-family in the body selector
+   - Current: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif
+   - Add Google Fonts link in HTML head if needed
+
+3. IMAGES: Replace placeholder image paths:
+   - assets/images/your-hero-image.jpg
+   - assets/images/cta-background.jpg
+
+4. CONTENT: Update all placeholder text in HTML:
+   - Company name, taglines, descriptions
+   - Feature descriptions and pricing
+
+5. LAYOUT: Adjust spacing and sizing:
+   - Container max-width (currently 1200px)
+   - Section padding (currently 120px)
+   - Grid gaps and margins
+
+6. ANIMATIONS: Customize or remove:
+   - iconFloat animation for the hero icon
+   - Hover effects and transitions
+   - Background patterns and textures
+
+This template provides a solid foundation for any modern website!
+*/
